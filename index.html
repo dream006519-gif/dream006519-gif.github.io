@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The lnkwell's computing notebook on networks, data systems and practical learning.">
+  <meta name="author" content="The lnkwell">
+  <meta name="theme-color" content="#f6f7f4">
+  <link rel="icon" href="data:,">
+  <title>The lnkwell | Computing notebook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" aria-label="The lnkwell, home">The lnkwell<span aria-hidden="true">/</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#notebook">Notebook</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A student's perspective</p>
+        <h1 id="hero-title">Learning how<br>systems connect.</h1>
+        <p class="intro">I'm The lnkwell, a computing student exploring networks, data systems, and practical machine learning.</p>
+        <a class="primary-link" href="#notebook">Open my notebook <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/circuit-board.jpg" width="1100" height="733" alt="A close view of a circuit board and its connected components" fetchpriority="high">
+        <figcaption>Small components. Connected systems.</figcaption>
+      </figure>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Start with a question.<br> Learn by building.</h2>
+      <div class="about-copy">
+        <p>I use this space to collect ideas as I study computing. I'm interested in what happens beneath the interfaces we use every day.</p>
+        <p>A web request, a stream of data, a model prediction: each offers a way to connect theory with something I can observe.</p>
+      </div>
+    </section>
+
+    <section class="interests wrap" id="interests" aria-labelledby="interests-title">
+      <h2 id="interests-title">What I'm learning</h2>
+      <div class="interest-list">
+        <article>
+          <h3>Networks</h3>
+          <p>How devices communicate, how protocols shape an exchange, and what packets reveal.</p>
+          <span class="topic">TCP / UDP / DNS / HTTPS</span>
+        </article>
+        <article>
+          <h3>Data systems</h3>
+          <p>How small operations combine to process data, from a single machine to distributed systems.</p>
+          <span class="topic">Python / MapReduce / Spark</span>
+        </article>
+        <article>
+          <h3>Machine learning</h3>
+          <p>How to prepare data, train a model, and understand what its predictions actually tell us.</p>
+          <span class="topic">Features / Models / Evaluation</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="request-section wrap" aria-labelledby="request-title">
+      <div class="request-heading">
+        <h2 id="request-title">Behind a page load</h2>
+        <p>A simplified HTTPS journey, one step at a time.</p>
+      </div>
+      <div class="request-demo">
+        <ol class="request-steps" aria-label="Steps in a simplified HTTPS request">
+          <li class="current" aria-current="step"><span class="step-number">1</span><span>DNS lookup</span></li>
+          <li><span class="step-number">2</span><span>TCP connection</span></li>
+          <li><span class="step-number">3</span><span>TLS handshake</span></li>
+          <li><span class="step-number">4</span><span>HTTP exchange</span></li>
+        </ol>
+        <div class="step-detail">
+          <div aria-live="polite" aria-atomic="true">
+            <h3 id="step-title">Find the destination</h3>
+            <p id="step-description">DNS translates a website's hostname into an IP address that the client can use.</p>
+          </div>
+          <button id="next-step" type="button">Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="demo-note">An illustration, not a live network test. Browsers may reuse cached information and existing connections.</p>
+      </div>
+      <noscript><p>The illustration above shows the first step. Enable JavaScript to explore the remaining steps.</p></noscript>
+    </section>
+
+    <section class="notebook wrap" id="notebook" aria-labelledby="notebook-title">
+      <figure class="notebook-image">
+        <img src="assets/notebook.jpg" width="1000" height="751" alt="A fountain pen resting on handwritten notes" loading="lazy">
+      </figure>
+      <div class="notebook-copy">
+        <h2 id="notebook-title">Notes worth keeping</h2>
+        <p>Short explanations to return to while learning.</p>
+        <details open>
+          <summary>A name and an address do different jobs</summary>
+          <p>A domain name gives people a memorable destination. DNS resolves it to an address. A server's address can change without changing the name people use.</p>
+        </details>
+        <details>
+          <summary>Sending bytes needs an agreement</summary>
+          <p>TCP delivers a byte stream. Applications still need a way to tell where a message starts and ends. Framing turns that stream into something meaningful.</p>
+        </details>
+        <details>
+          <summary>A prediction needs a fair check</summary>
+          <p>Keeping test data separate from training gives a model a more useful evaluation. A confusion matrix shows which classes it gets right and where errors occur.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>The lnkwell</p>
+    <a href="https://github.com/dream006519-gif">GitHub</a>
+    <a href="credits.html">Image credits</a>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
